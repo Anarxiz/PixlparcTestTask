@@ -1,0 +1,33 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# .NET
+**/[Bb]in/
+**/[Oo]bj/
+TestResults/
+*.nupkg
+*.snupkg
+
+# React / Node.js
+node_modules/
+dist/
+.vite/
+coverage/
+*.tsbuildinfo
+
+# Локальные настройки
+.env
+.env.*
+!.env.example
+appsettings.*.local.json
+
+# Логи
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*

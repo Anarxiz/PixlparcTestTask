@@ -1,0 +1,20 @@
+@host = https://localhost:7195
+
+POST {{host}}/request-code
+Content-Type: application/json
+
+{
+  "email": "test@example.com"
+}
+
+###
+
+POST {{host}}/verify-code
+Content-Type: application/json
+
+{
+  "email": "test@example.com",
+  "code": "123456"
+}
+
+###

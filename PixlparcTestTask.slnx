@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Элементы решения/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="PixlparcTestTask.Api/PixlparcTestTask.Api.csproj" />
+  <Project Path="PixlparcTestTask.Infrastructure/PixlparcTestTask.Infrastructure.csproj" Id="c661309d-a65d-4f8c-9e69-98211d18cdc0" />
+  <Project Path="PixlparcTestTask.MailSender/PixlparcTestTask.MailSender.csproj" />
+  <Project Path="PixlparcTestTask.Web/PixlparcTestTask.Web.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>
